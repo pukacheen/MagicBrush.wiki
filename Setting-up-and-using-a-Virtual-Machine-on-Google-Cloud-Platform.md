@@ -1,4 +1,5 @@
 # Set up a Virtual Machine on Google Cloud Platform
+
 We used a VM on GCP to train and run this project. To ensure that you have the same experience, you can set up your own VM to be similar to ours. Setting up a VM is hard if you're doing it for the first time. Google has a sort-of-good documentation [here](https://cloud.google.com/deep-learning-vm/docs/quickstart-marketplace), which gets you a VM with Tensorflow already installed.
 
 ### 1. Create a GCP project
