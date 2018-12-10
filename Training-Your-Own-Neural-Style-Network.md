@@ -1,4 +1,7 @@
-Add styles from famous paintings to any photo in a fraction of a second! [You can even style videos!](#video-stylization)
+"How can I style a painting based on my own images?" you ask. That's a great question. With the approach of 
+ Johnson's [Perceptual Losses for Real-Time Style Transfer and Super-Resolution](http://cs.stanford.edu/people/jcjohns/eccv16/), you have to train a new network for every painting! 
+
+Let's see how to do that.
 
 ![How the Transformation Network is used](https://raw.githubusercontent.com/pukacheen/MagicBrush/master/docs/network.png)
 
